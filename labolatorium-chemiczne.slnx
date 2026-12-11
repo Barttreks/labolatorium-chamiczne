@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BibliotekaKlas/BibliotekaKlas.csproj" Id="db3c25c0-064c-4ed8-a09f-56433385a5c1" />
+  <Project Path="MSTests/MSTests.csproj" Id="e0744673-b034-4c3d-9845-a00573cc3aeb" />
+  <Project Path="WinForms/WinForms.csproj" Id="fd82a435-fcee-4297-9e06-a8f5d275c8be" />
+</Solution>
