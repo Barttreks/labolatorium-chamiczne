@@ -1,5 +1,5 @@
 <Solution>
   <Project Path="BibliotekaKlas/BibliotekaKlas.csproj" />
   <Project Path="MSTest/MSTest.csproj" />
-  <Project Path="WinForms/WinForms.csproj" />
+  <Project Path="WinForms/WinForms.csproj" Id="fa608571-2c09-4a70-a359-14dc4e647652" />
 </Solution>
